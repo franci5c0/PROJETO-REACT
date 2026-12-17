@@ -1,8 +1,7 @@
-function VideoCard() {
+function VideoCard({ titulo, canal, visualizacoes }) {
     return (
-        <div>
-            <h3>Meu primeiro vídeo</h3>
-            <p>Meu canal . 100 views</p>
+        <div><h3>{titulo}</h3>
+        <p>{canal} . {visualizacoes}</p>
         </div>
     );
 }

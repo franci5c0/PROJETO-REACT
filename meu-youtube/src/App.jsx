@@ -1,13 +1,21 @@
+import VideoCard from './VideoCard';
 
-import VideoCard from "./VideoCard";
-
-function app() {
+function App() {
   return (
     <div>
       <h1>Meu Youtube</h1>
       <input type="text" placeholder="Pesquisar..." />
-      <VideoCard />
-      <VideoCard />
+
+      <VideoCard
+      titulo="Aprendendo React do zero"
+      canal= "Dev Iniciante"
+      visualizacoes= "10.000 visualizações"
+      />
+      <VideoCard
+      titulo="Gameplay Insana"
+      canal="Gamer Pro"
+      visualizacoes="1.000.000 visualizações"
+      />
     </div>
   );
 }
